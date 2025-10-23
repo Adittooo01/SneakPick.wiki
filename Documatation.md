@@ -1,3 +1,3 @@
-Adopt PEP-8 Coding Standard for Python
+adopt PEP-8 coding standard for python
 
 Link: https://peps.python.org/pep-0008
