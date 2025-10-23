@@ -1,3 +1,29 @@
-adopt PEP-8 coding standard for python
+# SPHINX Documentation Setup
 
-Link: https://peps.python.org/pep-0008
+## Overview
+
+We are using **SPHINX** for generating documentation in our Python projects. SPHINX helps automatically generate documentation from docstrings in the code.
+
+## SPHINX Documentation Tool
+
+### 1. Install the AutoDocstring Extension
+
+First, install the **autoDocstring** extension in the **Visual Studio Code** editor. This extension automatically generates Python docstrings for your code.
+
+### 2. Configure `settings.json`
+
+Once installed, a `settings.json` file will be created. This file contains properties for customizing the docstring format. You can edit it according to your project requirements.
+
+Here’s the configuration for `settings.json`:
+
+```json
+{
+    "autoDocstring.docstringFormat": "numpy",
+    "autoDocstring.includeExtendedSummary": true,
+    "autoDocstring.includeName": true,
+    "autoDocstring.logLevel": "Debug",
+    "autoDocstring.startOnNewLine": true,
+    "workbench.colorTheme": "GitHub Dark Default"
+}
+
+
