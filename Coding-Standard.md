@@ -27,30 +27,3 @@ Here’s the configuration for `settings.json`:
 }
 
 
-## 3. Documentation Format
-
-To apply the documentation format, use **three pairs of double quotation marks** in your docstring.
-
-Here is an example:
-
-```python
-def add(number1, number2):
-    """
-    add adds 2 numbers.
-
-    extended_summary
-
-    Parameters
-    ----------
-    number1 : int
-        First Number
-    number2 : int
-        Second Number
-
-    Returns
-    -------
-    int
-        Sum
-    """
-    return number1 + number2
-
