@@ -27,9 +27,7 @@ Here’s the configuration for `settings.json`:
 }
 
 
-4. Example: Simple Addition Function
-
-Below is an example that shows the documentation format for a simple addition function:
+##3.Documentation Format
 
 def add(number1, number2):
     """
@@ -52,16 +50,6 @@ def add(number1, number2):
     return number1 + number2
 
 
+##5. PEP 257 - Docstring Conventions
 
-
-In this example:
-
-i.Parameters describe the function arguments.
-
-ii.Returns describes the return value.
-
-iii.Extended summary gives further details about the function's purpose.
-
-5. PEP 257 - Docstring Conventions
-
-This documentation follows PEP 257, which is the Python standard for docstring conventions. It ensures consistency and readability in the documentation.
+This documentation follows PEP 257, the Python standard for docstring conventions. It ensures consistency and readability in the documentation.
