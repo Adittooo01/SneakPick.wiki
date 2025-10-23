@@ -27,8 +27,13 @@ Here’s the configuration for `settings.json`:
 }
 
 
-###3.Documentation Format
+## 3. Documentation Format
 
+To apply the documentation format, use **three pairs of double quotation marks** in your docstring.
+
+Here is an example:
+
+```python
 def add(number1, number2):
     """
     add adds 2 numbers.
@@ -49,7 +54,3 @@ def add(number1, number2):
     """
     return number1 + number2
 
-
-###4.PEP 257 - Docstring Conventions
-
-This documentation follows PEP 257, the Python standard for docstring conventions. It ensures consistency and readability in the documentation.
