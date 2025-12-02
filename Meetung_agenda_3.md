@@ -23,4 +23,4 @@ Discord Channel Link: SneakPick Discord
 3. GitHub Wiki: A GitHub wiki has been created to store project documentation
 and important information.
 GitHub Wiki Link: SneakPick Wiki
-1
+we will discuss about sds,architecture
